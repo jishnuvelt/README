@@ -93,9 +93,9 @@ gcc main.c -o output
 
 ## 👤 Author
 
-**Your Name**  
-Course / Department  
-College Name  
+JISHNU VEL T
+COMPUTER SCIENCE AND ENGINEERING
+NPR COLLEGE OF ENGINEERING AND TECHNOLOGY  
 
 ---
 
